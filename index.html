@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Sahal M | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammed Sahal M, BCA 1st-year student at Jain University.">
+  <!-- Retro fonts (needs internet once; the page still works with fallback fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar">
+    <a href="#home" class="logo" data-scroll>SAHAL<span>.EXE</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" data-scroll>Home</a></li>
+        <li><a href="#about" data-scroll>About</a></li>
+        <li><a href="#skills" data-scroll>Skills</a></li>
+        <li><a href="#achievements" data-scroll>Achievements</a></li>
+        <li><a href="#projects" data-scroll>Projects</a></li>
+        <li><a href="#certifications" data-scroll>Certifications</a></li>
+        <li><a href="#activities" data-scroll>Activities</a></li>
+        <li><a href="#contact" data-scroll>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button id="themeToggle" class="btn btn-small" aria-label="Switch between dark and light mode">☀ LIGHT</button>
+      <button id="menuToggle" class="btn btn-small menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span style="left:6%;top:18%;animation-delay:0s">{ }</span>
+        <span style="left:82%;top:14%;animation-delay:1s">&lt;/&gt;</span>
+        <span style="left:12%;top:72%;animation-delay:2s">01101</span>
+        <span style="left:88%;top:66%;animation-delay:.5s">C:\&gt;</span>
+        <span style="left:48%;top:6%;animation-delay:1.5s">print()</span>
+        <span style="left:70%;top:86%;animation-delay:2.5s">#include</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="window reveal">
+          <div class="title-bar"><span>welcome.txt</span><i aria-hidden="true">_ □ ×</i></div>
+          <div class="window-body">
+            <p class="muted">&gt; Hello, world! I am</p>
+            <h1>Mohammed Sahal M</h1>
+            <p class="typing">&gt; <span id="typed"></span><span class="cursor">█</span></p>
+            <p><strong>BCA 1st-Year Student</strong> at <strong>Jain University</strong></p>
+            <p class="muted">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+            <div class="btn-row">
+              <!-- Put your resume PDF in the same folder as index.html and name it resume.pdf -->
+              <a href="resume.pdf" download class="btn">⬇ Download Resume</a>
+              <a href="#projects" data-scroll class="btn btn-alt">▶ View My Projects</a>
+            </div>
+            <div class="btn-row">
+              <a href="https://github.com/MohammedSahalM-prog" target="_blank" rel="noopener" class="btn btn-small btn-alt">GitHub</a>
+              <a href="https://www.linkedin.com/in/muhammed-sahal-067674424" target="_blank" rel="noopener" class="btn btn-small btn-alt">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="window photo-window reveal">
+          <div class="title-bar"><span>photo.bmp</span><i aria-hidden="true">_ □ ×</i></div>
+          <div class="window-body">
+            <!-- Replace the src below with your photo, e.g. images/me.jpg -->
+            <img id="profilePhoto" alt="Profile photo placeholder for Mohammed Sahal M" width="260" height="260">
+            <p class="muted small">Visit #<span id="visitCount">1</span> from this browser</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">★ WELCOME TO MY HOMEPAGE ★ LEARNING C, PYTHON, JAVA &amp; WEB ★ BEST VIEWED ON ANY BROWSER ★ BCA @ JAIN UNIVERSITY ★ WELCOME TO MY HOMEPAGE ★ LEARNING C, PYTHON, JAVA &amp; WEB ★ BEST VIEWED ON ANY BROWSER ★ BCA @ JAIN UNIVERSITY ★</div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT + EDUCATION ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="two-col">
+          <div class="window reveal">
+            <div class="title-bar"><span>about_me.txt</span><i aria-hidden="true">_ □ ×</i></div>
+            <div class="window-body">
+              <!-- EDIT: replace these paragraphs with your own words -->
+              <h3>Why BCA?</h3>
+              <p class="muted">[Edit me] Write why you chose BCA and what excites you about computer science.</p>
+              <h3>What I enjoy</h3>
+              <p class="muted">[Edit me] Programming interests: for example problem solving, web pages, small Python programs.</p>
+              <h3>Learning goals</h3>
+              <p class="muted">[Edit me] What you want to learn this year: strong C and Python basics, Git, data structures, a few projects.</p>
+              <h3>Career aspirations</h3>
+              <p class="muted">[Edit me] Where you want to be after BCA: for example software developer, MCA, or data roles.</p>
+            </div>
+          </div>
+
+          <div class="window reveal">
+            <div class="title-bar"><span>education.log</span><i aria-hidden="true">_ □ ×</i></div>
+            <div class="window-body">
+              <ul class="timeline">
+                <li><b>Now</b><h4>Bachelor of Computer Applications (BCA), First Year</h4><p class="muted">Jain University</p></li>
+                <li><b>Expected 2029</b><h4>Graduation</h4><p class="muted">Edit this if your course length differs.</p></li>
+                <li><b>Before BCA</b><h4>[Edit me] Previous qualification</h4><p class="muted">For example 12th / PUC, board, stream and year.</p></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="lead muted">Skills I am learning. Press EDIT SKILLS to remove ones you have not learned yet or add your own. Changes are saved in this browser.</p>
+        <div class="btn-row">
+          <button id="editSkills" class="btn btn-small" aria-pressed="false">✎ EDIT SKILLS</button>
+          <button id="resetSkills" class="btn btn-small btn-alt" hidden>↺ RESET</button>
+        </div>
+        <form id="addSkillForm" class="add-skill" hidden>
+          <label for="skillGroup" class="sr-only">Skill group</label>
+          <select id="skillGroup"></select>
+          <label for="skillName" class="sr-only">New skill name</label>
+          <input id="skillName" type="text" maxlength="30" placeholder="New skill, e.g. SQL">
+          <button class="btn btn-small" type="submit">+ ADD</button>
+        </form>
+        <div id="skillsGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS (featured) ========== -->
+    <section id="achievements" class="section featured">
+      <div class="container">
+        <h2 class="section-title">★ Achievements ★</h2>
+        <p class="lead">Everything here is a <strong>SAMPLE placeholder</strong>. Replace each one with something you really did, and delete the rest.</p>
+        <div id="achFilters" class="filters" role="group" aria-label="Filter achievements by category"></div>
+        <div id="achGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="lead muted">Project ideas to build during your first year. Replace the links with your real repositories as you finish them.</p>
+        <div id="projectGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <p class="lead muted">Sample placeholders. Add only certificates you have earned.</p>
+        <div id="certGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ACTIVITIES ========== -->
+    <section id="activities" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Workshops &amp; Activities</h2>
+        <div class="window reveal">
+          <div class="title-bar"><span>activity_history.log</span><i aria-hidden="true">_ □ ×</i></div>
+          <div class="window-body"><ul id="activityTimeline" class="timeline"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="two-col">
+          <div class="window reveal">
+            <div class="title-bar"><span>contact_info.txt</span><i aria-hidden="true">_ □ ×</i></div>
+            <div class="window-body">
+              <ul class="contact-list">
+                <!-- EDIT: put your real email in both places below -->
+                <li>✉ Email: <a id="emailLink" href="mailto:your.email@example.com">your.email@example.com</a></li>
+                <li>in LinkedIn: <a href="https://www.linkedin.com/in/muhammed-sahal-067674424" target="_blank" rel="noopener">muhammed-sahal-067674424</a></li>
+                <li>&lt;/&gt; GitHub: <a href="https://github.com/MohammedSahalM-prog" target="_blank" rel="noopener">MohammedSahalM-prog</a></li>
+                <li>⌖ Location: <span class="muted">[optional: add your city]</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="window reveal">
+            <div class="title-bar"><span>new_message.exe</span><i aria-hidden="true">_ □ ×</i></div>
+            <div class="window-body">
+              <form id="contactForm" novalidate>
+                <label for="cName">Name</label>
+                <input id="cName" type="text" autocomplete="name">
+                <span class="error" id="errName"></span>
+                <label for="cEmail">Email</label>
+                <input id="cEmail" type="email" autocomplete="email">
+                <span class="error" id="errEmail"></span>
+                <label for="cSubject">Subject</label>
+                <input id="cSubject" type="text">
+                <span class="error" id="errSubject"></span>
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" rows="5"></textarea>
+                <span class="error" id="errMessage"></span>
+                <button class="btn" type="submit">✉ Open in my email app</button>
+                <p class="muted small">This site has no server. A valid form opens your email app with the message ready to send.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Mohammed Sahal M · Made with HTML, CSS &amp; JavaScript · Best viewed on any browser</p>
+  </footer>
+
+  <button id="toTop" class="btn to-top" aria-label="Back to top" hidden>▲</button>
+
+  <!-- Certificate / proof preview popup -->
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="window modal-box">
+      <div class="title-bar"><span id="modalTitle">preview</span><button id="modalClose" aria-label="Close preview">×</button></div>
+      <div class="window-body"><img id="modalImg" alt="" width="520" height="360"><p id="modalText" class="muted"></p></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
